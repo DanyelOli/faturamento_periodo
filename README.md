@@ -75,7 +75,3 @@ Ideal para relatórios financeiros, dashboards gerenciais ou análises de desemp
 - Acesso às tabelas `PCPEDC` e `PCPEDI` com permissões de leitura
 
 ---
-
-## 📬 Contato
-
-Caso precise de ajuda para adaptar a consulta ou integrar em relatórios BI, entre em contato.
